@@ -25,6 +25,14 @@ normalize_tag("  Python  ")  # "python"
 python -m unittest discover -s tests -v
 ```
 
+## CI
+
+Для pull request в `main` запускается GitHub Actions workflow `.github/workflows/checks.yml`:
+
+- Ubuntu;
+- Python 3.12;
+- `python -m unittest discover -s tests -v`.
+
 ## Структура
 
 ```text
